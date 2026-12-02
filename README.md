@@ -8,3 +8,7 @@
 git clone git@github.com:shis2004/hello-world.git
 cd hello-world
 ```
+
+## 说明
+
+本仓库用于演示 SSH 免密推送（已配置 ssh-agent）。
